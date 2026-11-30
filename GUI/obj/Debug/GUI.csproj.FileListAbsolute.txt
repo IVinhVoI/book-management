@@ -1,0 +1,70 @@
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.exe.config
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.exe
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\BLL.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\DTO.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\BLL.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\DTO.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_budget.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_document.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_transaction.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_admin.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_member.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_viewer.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.home.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.login.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.Properties.Resources.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.register.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.Up2Date
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.exe
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_generalstatistics.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_regulations.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_thehost.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_warehouse.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_doclist.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_rankings.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_transaction.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.viewer_home.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\DAL.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\bin\Debug\DAL.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_systemdiary.resources
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_document_addxedit.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.AssemblyReference.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_budget.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_document.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_document_addxedit.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_generalstatistics.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_regulations.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_systemdiary.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_thehost.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_transaction.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.admin_warehouse.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_admin.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_member.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.fmenu_viewer.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.home.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.login.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_doclist.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_rankings.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.member_transaction.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.Properties.Resources.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.register.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.viewer_home.resources
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.GenerateResource.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.CoreCompileInputs.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.exe
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.exe.config
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.exe
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\GUI.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\BLL.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\DTO.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\DAL.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\BLL.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\DTO.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\bin\Debug\DAL.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\GUI\obj\Debug\GUI.csproj.Up2Date
