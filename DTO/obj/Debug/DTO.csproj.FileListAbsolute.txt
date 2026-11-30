@@ -1,0 +1,12 @@
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\bin\Debug\DTO.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\bin\Debug\DTO.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\bin\Debug\DTO.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\bin\Debug\DTO.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.csproj.AssemblyReference.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.csproj.CoreCompileInputs.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\DTO\obj\Debug\DTO.pdb

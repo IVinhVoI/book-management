@@ -1,0 +1,22 @@
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\BLL.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\BLL.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\DAL.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\DTO.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\DAL.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\bin\Debug\DTO.pdb
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.AssemblyReference.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.Up2Date
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\obj\Debug\BLL.dll
+C:\Users\Anthony Vo\Downloads\ban_hoan_thien\Dean\BLL\obj\Debug\BLL.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\BLL.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\BLL.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\DAL.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\DTO.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\DAL.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\bin\Debug\DTO.pdb
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.AssemblyReference.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.CoreCompileInputs.cache
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\obj\Debug\BUS.csproj.Up2Date
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\obj\Debug\BLL.dll
+C:\Users\SV\Downloads\ban_hoan_thien\ban_hoan_thien\Dean\BLL\obj\Debug\BLL.pdb
