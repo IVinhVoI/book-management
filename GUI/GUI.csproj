@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8B121DF0-F690-4F34-BAEE-0664A3BA3F2E}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GUI</RootNamespace>
+    <AssemblyName>GUI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="admin\admin_budget_penalty.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_budget_penalty.Designer.cs">
+      <DependentUpon>admin_budget_penalty.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_document_addxedit.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_document_addxedit.Designer.cs">
+      <DependentUpon>admin_document_addxedit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_transaction_history.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_transaction_history.Designer.cs">
+      <DependentUpon>admin_transaction_history.cs</DependentUpon>
+    </Compile>
+    <Compile Include="menu\fmenu_admin.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="menu\fmenu_admin.Designer.cs">
+      <DependentUpon>fmenu_admin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="menu\fmenu_member.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="menu\fmenu_member.Designer.cs">
+      <DependentUpon>fmenu_member.cs</DependentUpon>
+    </Compile>
+    <Compile Include="menu\fmenu_viewer.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="menu\fmenu_viewer.Designer.cs">
+      <DependentUpon>fmenu_viewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="general\home.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="general\home.Designer.cs">
+      <DependentUpon>home.cs</DependentUpon>
+    </Compile>
+    <Compile Include="general\login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="general\login.Designer.cs">
+      <DependentUpon>login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="member\member_doclist.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="member\member_doclist.Designer.cs">
+      <DependentUpon>member_doclist.cs</DependentUpon>
+    </Compile>
+    <Compile Include="member\member_rankings.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="member\member_rankings.Designer.cs">
+      <DependentUpon>member_rankings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="member\member_transaction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="member\member_transaction.Designer.cs">
+      <DependentUpon>member_transaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="general\register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="general\register.Designer.cs">
+      <DependentUpon>register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_warehouse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_warehouse.Designer.cs">
+      <DependentUpon>admin_warehouse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_budget.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_budget.Designer.cs">
+      <DependentUpon>admin_budget.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_systemdiary.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_systemdiary.Designer.cs">
+      <DependentUpon>admin_systemdiary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_regulations.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_regulations.Designer.cs">
+      <DependentUpon>admin_regulations.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_generalstatistics.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_generalstatistics.Designer.cs">
+      <DependentUpon>admin_generalstatistics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_thehost.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_thehost.Designer.cs">
+      <DependentUpon>admin_thehost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_transaction.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_transaction.Designer.cs">
+      <DependentUpon>admin_transaction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="admin\admin_document.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="admin\admin_document.Designer.cs">
+      <DependentUpon>admin_document.cs</DependentUpon>
+    </Compile>
+    <Compile Include="viewer\viewer_home.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="viewer\viewer_home.Designer.cs">
+      <DependentUpon>viewer_home.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="admin\admin_budget.resx">
+      <DependentUpon>admin_budget.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_document.resx">
+      <DependentUpon>admin_document.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_document_addxedit.resx">
+      <DependentUpon>admin_document_addxedit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_generalstatistics.resx">
+      <DependentUpon>admin_generalstatistics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_regulations.resx">
+      <DependentUpon>admin_regulations.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_systemdiary.resx">
+      <DependentUpon>admin_systemdiary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_thehost.resx">
+      <DependentUpon>admin_thehost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_transaction.resx">
+      <DependentUpon>admin_transaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="admin\admin_warehouse.resx">
+      <DependentUpon>admin_warehouse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu\fmenu_admin.resx">
+      <DependentUpon>fmenu_admin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu\fmenu_member.resx">
+      <DependentUpon>fmenu_member.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="menu\fmenu_viewer.resx">
+      <DependentUpon>fmenu_viewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="general\home.resx">
+      <DependentUpon>home.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="general\login.resx">
+      <DependentUpon>login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="member\member_doclist.resx">
+      <DependentUpon>member_doclist.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="member\member_rankings.resx">
+      <DependentUpon>member_rankings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="member\member_transaction.resx">
+      <DependentUpon>member_transaction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="general\register.resx">
+      <DependentUpon>register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="viewer\viewer_home.resx">
+      <DependentUpon>viewer_home.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BLL\BUS.csproj">
+      <Project>{7f342e5a-c5a2-43a3-b826-f132a33e68be}</Project>
+      <Name>BUS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DTO\DTO.csproj">
+      <Project>{c0d32655-acf6-4235-b3d3-6db965ff06d0}</Project>
+      <Name>DTO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\background.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\addiconwhite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\deliconwhite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\editiconwhite.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\exceliconwhite20x20.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="images\searchwhite30x30.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
